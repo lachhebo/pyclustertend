@@ -12,13 +12,12 @@ keywords = ["cluster tendency", "clustering", "machine learning", "hopkins", "VA
 
 
 [tool.poetry.dependencies]
-python = ">=3.10, <3.15"
-numba = "^0.68.0"
-numpy = ">=2.2.6, <3.0"
-pandas = "^2.3.3"
-matplotlib = "^3.10.3"
-pytest = "^8.3.4"
-scikit-learn = "^1.7.2"
+python = ">=3.9, <3.15"
+numpy = ">=1.22.0, <3.0"
+pandas = "^2.0.0"
+matplotlib = "^3.5.0"
+pytest = "^8.0.0"
+scikit-learn = "^1.4.0"
 
 [tool.poetry.group.dev.dependencies]
 flake8 = "^7.1.1"

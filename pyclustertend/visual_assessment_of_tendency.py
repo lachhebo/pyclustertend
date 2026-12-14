@@ -3,7 +3,6 @@ from typing import Tuple
 import matplotlib.pyplot as plt
 import numpy as np
 from sklearn.metrics import pairwise_distances
-from numba import njit
 
 
 def vat(data: np.ndarray, return_odm: bool = False, figure_size: Tuple = (10, 10)):
@@ -46,8 +45,7 @@ def vat(data: np.ndarray, return_odm: bool = False, figure_size: Tuple = (10, 10
         return ordered_dissimilarity_matrix
 
 
-@njit(cache=True)
-def compute_ordered_dis_njit(matrix_of_pairwise_distance: np.ndarray):  # pragma: no cover
+def compute_ordered_dis_njit(matrix_of_pairwise_distance: np.ndarray):
     """
     The ordered dissimilarity matrix is used by visual assessment of tendency. It is a just a a reordering
     of the dissimilarity matrix.
